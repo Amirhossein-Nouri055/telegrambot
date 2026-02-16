@@ -1,0 +1,5 @@
+# Railway: build با Railpack (پایتون از روی requirements.txt و bot.py تشخیص داده می‌شود)
+# Start command در railpack.json تنظیم شده
+[deploy]
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 10
